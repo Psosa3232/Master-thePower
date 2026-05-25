@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de Pablo Sosa, estudiante de programación apasionado por resolver problemas con código.">
+    <meta name="author" content="Pablo Sosa">
+    <meta name="keywords" content="programación, desarrollo web, JavaScript, Python, SQL, NoSQL, portafolio, estudiante">
+    <title>Pablo Sosa | Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <span class="logo">Pablo Sosa</span>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Desarrollador en formación</h1>
+            <p>Transformando ideas en código, un proyecto a la vez.</p>
+        </section>
+
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>Soy Pablo Sosa, estudiante de programación con una gran pasión por resolver problemas mediante código limpio y eficiente. Disfruto enfrentar desafíos lógicos y construir soluciones que marquen la diferencia. Mi objetivo es seguir creciendo como desarrollador, aprendiendo nuevas tecnologías y colaborando en proyectos que me permitan aplicar mis conocimientos en entornos reales.</p>
+        </section>
+
+        <section id="portafolio">
+            <h2>Portafolio</h2>
+            <div class="portfolio-grid">
+                <article class="project-card">
+                    <img src="img/JavaScript.webp" alt="Logotipo de JavaScript sobre fondo amarillo">
+                    <h3>Katas JavaScript</h3>
+                    <p>Colección de ejercicios de lógica y algoritmos resueltos en JavaScript, desde bucles básicos hasta manipulación de arrays.</p>
+                </article>
+                <article class="project-card">
+                    <img src="img/Python.webp" alt="Logotipo de Python sobre fondo azul oscuro">
+                    <h3>Katas Python</h3>
+                    <p>Serie de retos de programación en Python enfocados en estructuras de datos, funciones y listas por comprensión.</p>
+                </article>
+                <article class="project-card">
+                    <img src="img/SQL.webp" alt="Logotipo de base de datos SQL sobre fondo celeste">
+                    <h3>SQL</h3>
+                    <p>Consultas SQL practicadas sobre bases de datos relacionales: SELECT, JOIN, subconsultas y agrupaciones.</p>
+                </article>
+                <article class="project-card">
+                    <img src="img/NoSQL.webp" alt="Logotipo de MongoDB sobre fondo verde oscuro">
+                    <h3>NoSQL</h3>
+                    <p>Ejercicios con bases de datos NoSQL (MongoDB): creación de documentos, filtros avanzados y operaciones de agregación.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p class="copyright">&copy; 2026 Pablo Sosa</p>
+        <ul class="social-links">
+            <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">X</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
